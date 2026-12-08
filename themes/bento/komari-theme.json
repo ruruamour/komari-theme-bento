@@ -1,0 +1,75 @@
+{
+  "name": "Bento · 便当",
+  "short": "bento",
+  "description": "模块化便当格监控主题：分区圆角小组件、独立配色指标格、地区一键筛选、多卡 GPU 与深浅双色模式，适配 Komari 1.6.2+ / Modular bento-grid dashboard with compartmentalized metric cells, region filter, multi-GPU support & light/dark modes for Komari 1.6.2+.",
+  "version": "1.0.0",
+  "author": "ruruamour",
+  "url": "https://github.com/ruruamour/komari-theme-bento",
+  "preview": "preview.webp",
+  "configuration": {
+    "type": "managed",
+    "name": {
+      "zh-CN": "Bento 主题设置",
+      "en": "Bento settings"
+    },
+    "data": [
+      {
+        "type": "title",
+        "name": {
+          "zh-CN": "外观",
+          "en": "Appearance"
+        }
+      },
+      {
+        "key": "colorMode",
+        "type": "select",
+        "options": "auto,light,dark",
+        "default": "auto",
+        "name": {
+          "zh-CN": "颜色模式",
+          "en": "Color mode"
+        },
+        "help": {
+          "zh-CN": "auto 跟随访客系统；访客也可以在页面右上角手动切换（会被记住）",
+          "en": "auto follows the visitor's system; visitors can still toggle it in the header (remembered)"
+        }
+      },
+      {
+        "key": "defaultView",
+        "type": "select",
+        "options": "grid,list",
+        "default": "grid",
+        "name": {
+          "zh-CN": "默认视图",
+          "en": "Default view"
+        },
+        "help": {
+          "zh-CN": "访客首次打开时的节点展示方式（之后会记住访客的选择）",
+          "en": "Initial node layout for first-time visitors"
+        }
+      },
+      {
+        "key": "showPrice",
+        "type": "switch",
+        "default": true,
+        "name": {
+          "zh-CN": "显示价格与到期标签",
+          "en": "Show price & expiry tags"
+        }
+      },
+      {
+        "key": "greeting",
+        "type": "switch",
+        "default": true,
+        "name": {
+          "zh-CN": "显示问候语",
+          "en": "Show greeting"
+        },
+        "help": {
+          "zh-CN": "在站点名称上方显示「下午好 👋」与日期",
+          "en": "Show “Good afternoon 👋” and the date above the site name"
+        }
+      }
+    ]
+  }
+}

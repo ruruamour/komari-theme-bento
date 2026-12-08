@@ -1,0 +1,15 @@
+{
+  "name": "komari-theme-bento",
+  "version": "1.0.0",
+  "description": "模块化便当格监控主题：分区圆角小组件、独立配色指标格、地区一键筛选、多卡 GPU 与深浅双色模式，适配 Komari 1.6.2+ / Modular bento-grid dashboard with compartmentalized metric cells, region filter, multi-GPU support & light/dark modes for Komari 1.6.2+.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.0",
+    "esbuild": "^0.28.2"
+  }
+}

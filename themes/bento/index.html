@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Komari Monitor</title>
+    <meta name="description" content="A simple server monitor tool." />
+    <meta name="theme-color" content="#f4f2fb" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/favicon.ico" />
+    <script>
+      // Resolve the colour mode before first paint (main.js re-applies it with the admin setting).
+      try {
+        var o = localStorage.getItem("kt-bento-mode"),
+          d = localStorage.getItem("kt-bento-mode-default") || "auto",
+          m = o === "light" || o === "dark" ? o : d === "light" || d === "dark" ? d : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = m;
+      } catch (e) {}
+    </script>
+    <!--CSS-->
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>This page needs JavaScript.</noscript>
+    <!--JS-->
+  </body>
+</html>
